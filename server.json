@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.oscar-47/shopix-ai",
+  "title": "Shopix AI — Ecommerce Product Visuals",
+  "description": "AI product photos, Amazon listing sets, detail pages, translation & video via hosted Remote MCP.",
+  "version": "1.0.0",
+  "websiteUrl": "https://shopix-ai.company/en/integrations/agent-tools",
+  "repository": {
+    "url": "https://github.com/oscar-47/shopix-ai-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://shopix-ai.company/api/mcp"
+    }
+  ]
+}

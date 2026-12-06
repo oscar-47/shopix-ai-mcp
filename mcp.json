@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "shopix": {
+      "url": "https://shopix-ai.company/api/mcp",
+      "headers": {
+        "Authorization": "Bearer sk_shopix_YOUR_API_KEY"
+      }
+    }
+  }
+}
