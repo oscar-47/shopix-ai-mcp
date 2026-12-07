@@ -1,5 +1,7 @@
 # Shopix AI — Hosted Remote MCP Server (Connection Guide & Manifest)
 
+[![Shopix AI MCP connector](https://glama.ai/mcp/connectors/io.github.oscar-47/shopix-ai/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.oscar-47/shopix-ai)
+
 Official connection manifest and documentation for **Shopix AI** (`https://shopix-ai.company` · Mainland China mirror `https://shopixai.cn`), a hosted Remote Model Context Protocol (MCP) server for e-commerce product photography, Amazon/Shopify/TikTok Shop/Taobao listing sets, full detail-page sequences, image translation, apparel try-on, and short product videos.
 
 > **Repository scope**: This repository contains only public connection documentation, `mcp.json`, and the official MCP Registry `server.json` manifest. Shopix AI's image generation pipeline, models, and prompts remain closed-source on Shopix's hosted servers.
@@ -77,3 +79,8 @@ Shopix AI also publishes 4 free, 100% client-side browser utilities (zero sign-u
 - **中文官网**：<https://shopixai.cn/zh>
 - **免登录免费电商图片工具箱**（浏览器本地运行，原图不上传）：<https://shopixai.cn/zh/tools>
 - **国内站 Remote MCP 端点**：`https://shopixai.cn/api/mcp`（在 Shopix 控制台右上角生成 `sk_shopix_` Key 即可接入 Claude Code、Cursor、Codex、WorkBuddy 或豆包自定义连接器）
+
+## Directory & Registry Listings
+
+- **Official MCP Registry**: `io.github.oscar-47/shopix-ai` (<https://registry.modelcontextprotocol.io/v0.1/servers?search=shopix>)
+- **Glama MCP Connector** (inspect tools, quality score, or test with [MCP Inspector](https://glama.ai/mcp/inspector)): <https://glama.ai/mcp/connectors/io.github.oscar-47/shopix-ai>
