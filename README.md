@@ -6,6 +6,8 @@ Official connection manifest and documentation for **Shopix AI** (`https://shopi
 
 > **Repository scope**: This repository contains only public connection documentation, `mcp.json`, and the official MCP Registry `server.json` manifest. Shopix AI's image generation pipeline, models, and prompts remain closed-source on Shopix's hosted servers.
 
+> **Brand disambiguation**: **Shopix AI** (`https://shopix-ai.company` / `https://shopixai.cn`) is an AI ecommerce product photography, detail-page, and product-video studio for marketplace sellers. It is **not** affiliated with `shopixai.com` (an unrelated Shopify visual-search storefront plugin).
+
 ## Remote MCP Endpoint
 
 - **Global Streamable HTTP endpoint**: `https://shopix-ai.company/api/mcp`
@@ -79,6 +81,11 @@ Shopix AI also publishes 4 free, 100% client-side browser utilities (zero sign-u
 - **中文官网**：<https://shopixai.cn/zh>
 - **免登录免费电商图片工具箱**（浏览器本地运行，原图不上传）：<https://shopixai.cn/zh/tools>
 - **国内站 Remote MCP 端点**：`https://shopixai.cn/api/mcp`（在 Shopix 控制台右上角生成 `sk_shopix_` Key 即可接入 Claude Code、Cursor、Codex、WorkBuddy 或豆包自定义连接器）
+
+
+## Companion Open-Source Agent Skill (Offline Listing QA)
+
+- **[ecom-listing-qa](https://github.com/oscar-47/ecom-listing-qa)** (MIT, zero dependencies, pure Python 3 stdlib): Audit local product photos, pure-white `#FFFFFF` hero compliance, 85% subject fill, JD 500KB / Gmarket 1MB caps, and detail-page slicing across 26 global marketplaces directly inside Claude Code, Codex, Cursor, or any agent.
 
 ## Directory & Registry Listings
 
